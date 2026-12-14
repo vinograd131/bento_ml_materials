@@ -10,11 +10,11 @@
     "evening": {"v1": 361, "v2": 639},
     "rainy_night": {"v1": 63, "v2": 0}
   },
-  "bento_tag": "bike_demand_service:idja6oxxv6itz6pq",
-  "bento_kib": 34,
-  "build_s": 8.5,
+  "bento_tag": "bike_demand_service:jljm4lhxzc6rvseu",
+  "bento_kib": 33,
+  "build_s": 10.4,
   "containerize_s": 264,
   "image_gb": 1.44,
-  "container_start_s": 14.5,
-  "container_mem_mib": 252
+  "container_start_s": 10.6,
+  "container_mem_mib": 296
 }

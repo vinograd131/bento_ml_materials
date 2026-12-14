@@ -11,7 +11,6 @@ MODEL_TAG = os.getenv("BIKE_MODEL", "bike_demand:latest")
 
 
 class Ride(BaseModel):
-    """Условия за один час — «сырые» поля, препроцессинг внутри модели."""
     season: Literal["spring", "summer", "fall", "winter"]
     weather: Literal["clear", "misty", "rain", "heavy_rain"]
     temp: float = Field(ge=-20, le=50, description="Температура, °C")
@@ -23,7 +22,7 @@ class Ride(BaseModel):
     holiday: bool = False
 
 
-# Окружение для Bento и Docker-образа (рекомендуемый способ с BentoML 1.3.20 вместо bentofile.yaml)
+# Окружение для Bento и Docker-образа рекомендуемый способ с BentoML 1.3.20 вместо bentofile.yaml
 image = bentoml.images.Image(python_version="3.11").python_packages("scikit-learn==1.9.1", "pandas")
 
 

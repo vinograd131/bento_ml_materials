@@ -3,7 +3,7 @@
 ## За день до доклада
 
 - [ ] Запустить Docker Desktop, проверить `docker images bike_demand_service`
-- [ ] `bentoml models list` — две версии `bike_demand`
+- [ ] `bentoml models list` — есть v1 (`6nn6ripxb2uw76pq`) и v2 (`7boh3n7xb2hbl6pq`); лишние версии с репетиций можно удалить: `bentoml models delete bike_demand:<тег> -y`
 - [ ] Сделать запасные скриншоты: Swagger UI (639 и ошибка 400), вывод `client.py`, `bentoml list`, `docker run`, откат (361)
 - [ ] Открыть два терминала PowerShell в папке проекта, в обоих активировать окружение:
   `C:\Users\HP\.venvs\bentoml-seminar\Scripts\Activate.ps1`
@@ -20,7 +20,7 @@ bentoml models list
 bentoml models get bike_demand:latest
 ```
 
-Сказать: модель сохранена вместе с препроцессингом; тег = имя:версия; в метаданных лежат MAE и список признаков. v1 обучена заранее — видно две версии.
+Сказать: модель сохранена вместе с препроцессингом; тег = имя:версия; в метаданных лежат MAE и список признаков. v1 и v2 обучены заранее, сверху — только что сохранённая версия: каждое сохранение получает новый тег, `latest` — самая свежая.
 
 ### 2. Код сервиса — 2 мин (`service.py` в редакторе)
 
@@ -62,7 +62,7 @@ bentoml list
 
 ```powershell
 docker images bike_demand_service
-docker run --rm -p 3000:3000 bike_demand_service:idja6oxxv6itz6pq
+docker run --rm -p 3000:3000 bike_demand_service:jljm4lhxzc6rvseu
 ```
 
 Терминал 2: `python client.py` → те же **639** и **0**. Это тот же ответ, что и без Docker.

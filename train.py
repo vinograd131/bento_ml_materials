@@ -34,9 +34,6 @@ X, y = df[cat + num], df["count"]
 split = int(len(df) * 0.8)
 X_train, X_test, y_train, y_test = X[:split], X[split:], y[:split], y[split:]
 
-# Препроцессинг — часть модели: сервис принимает «сырые» поля.
-# ColumnTransformer видит только нужные столбцы — лишние поля запроса игнорируются,
-# поэтому v1 и v2 работают за одним и тем же API
 pipe = Pipeline([
     ("select", ColumnTransformer(
         [("cat", OneHotEncoder(handle_unknown="ignore", sparse_output=False), cat),
