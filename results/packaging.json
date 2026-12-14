@@ -1,0 +1,20 @@
+{
+  "_source": "замеры 13–14.12.2026: train.py, client.py (v2 и v1 через BIKE_MODEL), bentoml list / models list, bentoml containerize, docker run + docker stats",
+  "mae_v1": 143.1,
+  "mae_v2": 83.9,
+  "fit_seconds": 0.5,
+  "model_tag": "bike_demand:7boh3n7xb2hbl6pq",
+  "model_tag_v1": "bike_demand:6nn6ripxb2uw76pq",
+  "model_kib": 363,
+  "scenarios": {
+    "evening": {"v1": 361, "v2": 639},
+    "rainy_night": {"v1": 63, "v2": 0}
+  },
+  "bento_tag": "bike_demand_service:idja6oxxv6itz6pq",
+  "bento_kib": 34,
+  "build_s": 8.5,
+  "containerize_s": 264,
+  "image_gb": 1.44,
+  "container_start_s": 14.5,
+  "container_mem_mib": 252
+}
